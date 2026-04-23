@@ -1,8 +1,0 @@
-.organisation__members {
-    padding: 2rem 1rem;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    gap: 1.5rem;
-    min-height: 60vh;
-}
