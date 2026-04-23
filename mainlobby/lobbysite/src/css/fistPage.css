@@ -1,0 +1,398 @@
+.first__page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem ;
+    font-family: "Inter", sans-serif;
+}
+
+.first__page__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 1060px;
+    margin-bottom: 2rem;
+}
+
+.main__title {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 3rem;
+    font-weight: 800;
+    font-size: 22px;
+    max-width: 572px;
+    max-height: 140px;
+    width: 100%;
+    height: 100%;
+    padding: 0rem 3rem;
+    text-align: start;
+}
+
+.slim-word {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.slim-word-1 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.main__button {
+    align-items: center;
+    display: flex;
+    flex: 20%;
+}
+
+.main__button a {
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    max-width: 440px;
+    width: 100%;
+    font-size: clamp(26px, 2vw + 1rem, 16px);
+    color: black;
+    border: 1px solid #a8d9ff;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(90deg,
+            #77BEF0 0.8%,
+            rgba(246, 244, 236, 0.5) 24.2%,
+            #FF9B06 50%,
+            rgba(246, 244, 236, 0.5) 75.8%,
+            #77BEF0 99.2%);
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+    transition: background-position 0.6s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.main__button a:hover {
+    background-position: 100% 50%;
+    box-shadow: 6px 9px 20px 0px rgba(0, 0, 0, 0.35);
+    transform: translateY(-2px);
+}
+
+.main__block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    gap: 1rem;
+}
+
+.block__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.block__top-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 518px;
+    width: 100%;
+    background: rgba(255, 255, 255, 1);
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+    padding: 1rem 2rem;
+    border-radius: 43px;
+    text-align: start;
+}
+
+.block__top-left h2 {
+    max-width: 411px;
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 32px;
+    line-height: 41px;
+    letter-spacing: -0.04em;
+    margin-bottom: 14px;
+}
+
+.block__top-left p {
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.03em;
+    margin-bottom: 0;
+}
+
+.block__top-right {
+    display: flex;
+    align-items: center;
+    position: relative;
+    max-width: 816px;
+    width: 100%;
+    background: linear-gradient(320deg, #F6F4EC -8.71%, #77BEF0 36.15%, #3B5E77 102.67%);
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+    padding: 1rem 2rem;
+    border-radius: 43px;
+}
+
+.block__top-right p {
+    max-width: 525px;
+    margin-bottom: 0px;
+    width: 100%;
+    color: rgba(246, 244, 236, 1);
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 46px;
+    letter-spacing: -0.03em;
+}
+
+.slim-word-2 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.block__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.block__bottom-left {
+    max-width: 786px;
+    width: 100%;
+}
+
+.block__bottom-left__img {
+    position: relative;
+    padding-bottom: 48.1%;
+    overflow: auto;
+    border-radius: 43px;
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+}
+
+.block__bottom-left__img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 43px;
+}
+
+.block__bottom-right {
+    width: 100%;
+    max-width: 450px;
+    max-height: 378px;
+    background:
+        linear-gradient(320deg, rgba(246, 244, 236, 0) 0%, rgba(119, 190, 240, 0.7) 90%),
+        url('../pict/Mask.svg');
+    background-size: cover;
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+    padding: 1rem 2rem;
+    border-radius: 43px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.main__title-calendar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 24px;
+    padding: 0rem 1rem;
+    text-align: center;
+}
+
+.main__button-calendar-container{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0.3rem;
+    width: 100%;
+}
+
+.main__title-calendar h1 {
+    font-size: 38px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 1.2;
+    max-width: 400px;
+    width: 100%;
+}
+
+.slim-word-6 {
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.main__button-calendar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main__button-calendar a {
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    text-align: center;
+    max-width: 320px;
+    width: 100%;
+    font-size: 24px;
+    color: black;
+    border: 1px solid #a8d9ff;
+    border-radius: 1rem;
+    padding: 0.8rem 1.5rem;
+    background: linear-gradient(90deg,
+            #77BEF0 0.8%,
+            rgba(246, 244, 236, 0.5) 24.2%,
+            #FF9B06 50%,
+            rgba(246, 244, 236, 0.5) 75.8%,
+            #77BEF0 99.2%);
+    background-size: 200% 100%;
+    background-position: 0% 50%;
+    box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.27);
+    transition: background-position 0.6s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+}
+
+.main__button-calendar a:hover {
+    background-position: 100% 50%;
+    box-shadow: 6px 9px 20px 0px rgba(0, 0, 0, 0.35);
+    transform: translateY(-2px);
+    font-style: normal;
+    font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+    .block__top-left h2,
+    .block__top-right span {
+        font-size: 32px;
+    }
+
+    .block__top-right p,
+    .block__top-left p {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 900px) {
+    .first__page {
+        padding: 0 1rem;
+    }
+
+    .first__page__title {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .main__title {
+        text-align: center;
+        padding: 0 1rem;
+        max-width: 100%;
+        font-size: 16px;
+        margin-bottom: 1rem;
+    }
+
+    .main__title h1 {
+        font-size: 42px;
+    }
+
+    .main__button a {
+        font-size: 18px;
+    }
+
+    .block__top {
+        flex-direction: column;
+    }
+
+    .block__top-left,
+    .block__top-right {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .block__bottom {
+        flex-direction: column;
+    }
+
+    .block__bottom-left,
+    .block__bottom-right {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .block__bottom-right {
+        height: auto;
+        min-height: 200px;
+    }
+
+    .block__top-left h2,
+    .block__top-right span {
+        font-size: 22px;
+        margin-bottom: 0.3rem;
+    }
+
+    .block__top-right p,
+    .block__top-left p {
+        font-size: 22px;
+        max-width: 100%;
+        width: 100%;
+        margin-bottom: 0;
+    }
+
+    .slim-word-1 {
+        font-family: "Inter", sans-serif;
+        font-style: normal;
+        font-size: inherit;
+        font-weight: inherit;
+    }
+}
+
+/* Hero bubble - UAL description shown between title and button on mobile */
+.main__hero-bubble {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .main__hero-bubble {
+        display: flex;
+        background: rgba(255, 255, 255, 0.92);
+        border-radius: 24px;
+        padding: 1rem 1.5rem;
+        box-shadow: 4px 7px 16px 0px rgba(0, 0, 0, 0.15);
+        text-align: center;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .main__hero-bubble p {
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.5;
+        color: #1B1B1B;
+        margin: 0;
+    }
+}

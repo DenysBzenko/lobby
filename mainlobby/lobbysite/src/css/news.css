@@ -1,0 +1,146 @@
+/* ── News list page ── */
+.news {
+  min-height: 60vh;
+  padding-bottom: 3rem;
+}
+
+.news__title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  color: #1B1B1B;
+}
+
+/* Featured first card — full width, large */
+.news__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ── Every card is a horizontal row ── */
+.news__card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  background: rgba(255,255,255,0.9);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.07);
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.news__card--link:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,0.11);
+  transform: translateY(-2px);
+}
+
+/* First card gets a bigger hero image on top */
+.news__card:first-child {
+  grid-template-columns: 1fr;
+  grid-template-rows: 300px auto;
+}
+
+.news__card:first-child .news__image {
+  height: 300px;
+}
+
+/* Image pane */
+.news__image-wrap {
+  overflow: hidden;
+  height: 100%;
+}
+
+.news__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.news__card:hover .news__image {
+  transform: scale(1.03);
+}
+
+/* No-image placeholder */
+.news__image-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 160px;
+  background: linear-gradient(135deg, #77BEF0 0%, #F6F4EC 100%);
+}
+
+/* Content pane */
+.news__content {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.news__date {
+  font-size: 0.8rem;
+  color: rgba(27,27,27,0.5);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.news__card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #1B1B1B;
+  margin: 0;
+}
+
+/* First card title bigger */
+.news__card:first-child .news__card-title {
+  font-size: 1.6rem;
+}
+
+.news__card-excerpt {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(27,27,27,0.65);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.news__card:first-child .news__card-excerpt {
+  -webkit-line-clamp: 4;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .news__card {
+    grid-template-columns: 140px 1fr;
+  }
+
+  .news__card:first-child {
+    grid-template-columns: 1fr;
+    grid-template-rows: 220px auto;
+  }
+
+  .news__card:first-child .news__image {
+    height: 220px;
+  }
+
+  .news__card-title {
+    font-size: 1rem;
+  }
+
+  .news__card:first-child .news__card-title {
+    font-size: 1.25rem;
+  }
+
+  .news__content {
+    padding: 1rem;
+  }
+}

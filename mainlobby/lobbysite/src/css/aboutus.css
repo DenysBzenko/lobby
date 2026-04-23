@@ -1,0 +1,213 @@
+.about__us {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 1rem;
+    gap: 1rem;
+}
+
+.about-us-top,
+.about-us-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+}
+
+.who-we-are {
+    max-width: 417px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 1rem;
+    color: rgba(246, 244, 236, 1);
+    padding: 1rem 2rem;
+    background: linear-gradient(290deg, #F6F4EC -8.71%, #77BEF0 36.15%, #3B5E77 102.67%);
+    border-radius: 43px;
+}
+
+.participants {
+    max-width: 768px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 1rem;
+    border-radius: 43px;
+    color: black;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 1);
+}
+
+.police {
+    max-width: 768px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 1rem;
+    color: rgba(246, 244, 236, 1);
+    padding: 1rem 2rem;
+    background: linear-gradient(290deg, #F6F4EC -8.71%, #77BEF0 36.15%, #3B5E77 102.67%);
+    border-radius: 43px;
+}
+
+.ceo {
+    max-width: 417px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 1rem;
+    color: black;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 1);
+
+
+    border-radius: 43px;
+}
+
+.who-we-are h3,
+.police h3 {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 48px;
+    line-height: 41px;
+    letter-spacing: -4%;
+}
+
+.who-we-are p,
+.police p {
+    font-family: "Inter";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -4%;
+}
+
+.participants h3,
+.ceo h3 {
+    font-family: "Inter";
+    font-weight: 600;
+    font-style: italic;
+    font-size: 48px;
+    line-height: 41px;
+    letter-spacing: -4%;
+}
+
+.participants p,
+.ceo p {
+    font-family: "Inter";
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -4%;
+}
+
+.who-we-are a,
+.police a {
+    background: rgba(255, 255, 255, 1);
+    border-radius: 43px;
+    padding: 1rem;
+    align-self: flex-end;
+}
+
+.participants a,
+.ceo a {
+    background: linear-gradient(204.67deg, #77BEF0 -24.31%, #FFFFFF 120.9%);
+
+    border-radius: 43px;
+    padding: 1rem;
+    align-self: flex-end;
+}
+
+.police-btn img {
+    transition: all 0.3s;
+
+}
+
+.police-btn:hover img {
+    transform: scale(1.2);
+    transition: all 0.3s;
+}
+
+.who-we-are a,
+.participants a,
+.ceo a,
+.police a {
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.who-we-are a::before,
+.participants a::before,
+.ceo a::before,
+.police a::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(244.67deg, #77BEF0 4.31%, #FFFFFF 70.9%);
+    border-radius: 43px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: -1;
+}
+
+.who-we-are a:hover::before,
+.participants a:hover::before,
+.ceo a:hover::before,
+.police a:hover::before {
+    opacity: 1;
+}
+
+@media (max-width: 900px) {
+
+    .about-us-top,
+    .about-us-bottom {
+        flex-direction: column;
+    }
+
+    .who-we-are,
+    .participants,
+    .ceo,
+    .police {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .who-we-are h3,
+    .police h3,
+    .participants h3,
+    .ceo h3 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+    .who-we-are p,
+    .police p,
+    .participants p,
+    .ceo p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .about__us {
+        padding: 0 1rem;
+    }
+}
